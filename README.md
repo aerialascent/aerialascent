@@ -4,3 +4,9 @@
   <h1># ascent</h1>
   <p>web developer && ui/ux enthusiast</p>
 </div>
+
+## # what i'm working on
+
+- [/selenium-ui](https://github.com/aerialascent/selenium-ui) – a ui library that bring's [imputnet/helium-prism](https://github.com/imputnet/helium-prism) to react with more components
+
+looking kinda empty rn idk
