@@ -6,4 +6,4 @@
 
 - [/selenium-ui](https://github.com/aerialascent/selenium-ui) – a ui library that brings [imputnet/helium-prism](https://github.com/imputnet/helium-prism) to react with more components
 
-looking kinda empty rn idk
+nothing else really atm
